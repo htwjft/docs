@@ -1,0 +1,77 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "maple",
+  "name": "Height Documentation",
+  "colors": {
+    "primary": "#0094ff",
+    "light": "#88d4ff",
+    "dark": "#003595"
+  },
+  "navigation": {
+    "groups": [
+      {
+        "group": "Home",
+        "pages": [
+          "introduction"
+        ]
+      },
+      {
+        "group": "Server Management",
+        "pages": [
+          "server-management/domains",
+          "server-management/add-a-plugin"
+        ]
+      },
+      {
+        "group": "Billing & Payment Management",
+        "pages": [
+          "how-do-i-cancel-my-plan"
+        ]
+      },
+      {
+        "group": "Miscellaneous",
+        "pages": [
+          "server-management/advertising"
+        ]
+      }
+    ]
+  },
+  "navbar": {
+    "links": [
+      {
+        "label": "Support",
+        "href": "https://billing.heightnodes.com/submitticket.php"
+      },
+      {
+        "label": "Create a Server",
+        "href": "https://heightnodes.com/"
+      },
+      {
+        "label": "Join Our Discord",
+        "href": "https://discord.gg/5Zb69dchbW"
+      }
+    ]
+  },
+  "contextual": {
+    "options": [
+     "copy",
+     "view",
+     "chatgpt",
+     "claude",
+     "perplexity",
+     "mcp",
+     "cursor",
+     "vscode"
+   ]
+  },
+  "footer": {
+    "socials": {
+      "discord": "https://discord.gg/5Zb69dchbW"
+    }
+  },
+  "logo": "/images/logo.png",
+  "favicon": "/images/NewProject(64).png",
+  "interaction": {
+    "drilldown": false
+  }
+}
